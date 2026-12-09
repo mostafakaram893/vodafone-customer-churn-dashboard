@@ -10,6 +10,8 @@ A four-page interactive Power BI dashboard on customer churn for a telecom/ISP b
 
 **Live report:** https://app.powerbi.com/view?r=eyJrIjoiMjlmOGQ4ZWUtYWI2YS00NjM2LTkyZGMtM2FmNGJlZjFhZjZkIiwidCI6IjI1Y2UwMjYxLWJiZDYtNDljZC1hMWUyLTU0MjYwODg2ZDE1OSJ9
 
+**[Download the dashboard (voda.pbix)](https://github.com/mostafakaram893/vodafone-customer-churn-dashboard/blob/main/voda.pbix)**
+
 ## 🗃️ Data Source
 - **Practice data.** This is a practice project built on a public sample customer-churn dataset (7,043 telecom customers). It is not Vodafone data, and no figure in this report describes Vodafone's real customers or business. The Vodafone name and brand colours are used as a design theme only.
 - The dataset carries the facts for each customer: services subscribed (internet type, online security, tech support, streaming), contract type, tenure, monthly and yearly charges, payment method, admin and tech support tickets, and whether the customer churned.
@@ -29,11 +31,11 @@ A four-page interactive Power BI dashboard on customer churn for a telecom/ISP b
 ## 📁 Repository Structure
 ```text
 vodafone-customer-churn-dashboard/
-├── bi/
-│   └── Vodafone-Customer-Churn-Dashboard.pbix
+├── voda.pbix
 └── README.md
 ```
 
 ## 📁 How to View
-1. Download `bi/Vodafone-Customer-Churn-Dashboard.pbix`.
+1. Download [`voda.pbix`](https://github.com/mostafakaram893/vodafone-customer-churn-dashboard/blob/main/voda.pbix).
 2. Open it in Power BI Desktop (the HTML Content custom visual is embedded).
+
